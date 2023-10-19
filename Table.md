@@ -1,6 +1,6 @@
 # Table of contents
 1. [My topic title](#Heading-1)
-2. [my topic subtitle](#Heading-2)
+2. [my topic subtitle](#bhosdike)
 3. [S](#S)
 3. [A](#A)
 3. [U](#U)
