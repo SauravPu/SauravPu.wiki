@@ -1,3 +1,6 @@
+1. [My topic title](#My-topic-title)
+2. [my topic subtitle](#my-topic-subtitle)
+
 # Heading 1
 
 Here is my text
